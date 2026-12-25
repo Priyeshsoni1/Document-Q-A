@@ -2,7 +2,7 @@
 
 Ask questions about a set of PDF documents and get answers with the document and page they came from. If the documents don't contain the answer, it says so.
 
-**Live app:** [Document Q&A on Render](https://https-document-q-a-uqh9-onrender-com.onrender.com/). It runs on free hosting, so the first load can take a minute or two.
+**Live app:** [Document Q&A on Render](https://https-document-q-a-uqh9-onrender-com.onrender.com/). The demo is loaded with documents about my own work, so you can ask it about me. It runs on free hosting, so the first load can take a minute or two.
 
 **Stack:** Python, FastAPI, LangChain, Pinecone, OpenAI embeddings, RAGAS, Streamlit, Docker
 
